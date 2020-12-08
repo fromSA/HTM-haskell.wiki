@@ -1,6 +1,11 @@
-# Functions Tested
+# Tests
 - [ ] updateOverlap
     - [ ] Compute overlap
     - [ ] isColumnActive
 - [ ] updateInhibition
 - [ ] learn
+- [ ] Double check that no duplicates occur in randIndecies in Region.Utils
+- [ ] Double check boosting update.
+- [ ] Clean up and improve Code
+    - [ ] avoid code duplicate
+- [ ] inhibition radius is updated correctly
