@@ -26,7 +26,7 @@
 - [ ] Encoders
     - [ ] add other types of Encoders.
         {- Numeric Range
-        | NumbericLog -- These are types of encodings.
+        | Numeric Log -- These are types of encodings.
         | Delta
         | Category Cyclic Order
         | Geospatial Range Speed
