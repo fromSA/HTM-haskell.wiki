@@ -41,16 +41,16 @@
 - [ ] Allow saving and loading the model.
 
 ## Model
-- [ ] The columns depend on the moving average when being initialised. This should something the HTM algorithm should deside.
-- Semantic
-     - [ ] Convert FeedForwardSynapse to ProximalSynapse and Synapses to DistalSynapse
-     - [ ] Change _connectionStrength and _conStr to PermenanceValue. Maybe not.
 - Correctness
      - [ ] change initConnectionStrength to be defined by a distribution function with a center.
      - [ ] break ties randomly when choosing the least used cell or best matching.
+- Semantic
+     - [ ] Convert FeedForwardSynapse to ProximalSynapse and Synapses to DistalSynapse
+     - [ ] Change _connectionStrength and _conStr to PermenanceValue. Maybe not.
 - Performance
      - [ ] Improve performance of getting random cell in HTM.Region.Utils
 - Implementation choices
+     - [ ] The columns depend on the moving average when being initialised. This should something the HTM algorithm should deside.
      - [ ] Convert explicit numbers in module to constant values
      - [ ] Combine newSynapse in HTM.hs with initSynapse in Region.hs
      - [ ] Convert MovingAverage to a bit, use Data.Bits
