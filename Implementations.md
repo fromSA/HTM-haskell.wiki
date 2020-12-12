@@ -24,8 +24,8 @@
 
 ## Model
 - Correctness
-     - [ ] change initConnectionStrength to be defined by a distribution function with a center.
-     - [ ] break ties randomly when choosing the least used cell or best matching.
+     - [ ] Change initConnectionStrength to be defined by a distribution function with a center.
+     - [ ] Break ties randomly when choosing the least used cell or best matching segment.
 - Semantic
      - [ ] Convert FeedForwardSynapse to ProximalSynapse and Synapses to DistalSynapse
      - [ ] Change `_connectionStrength` and `_conStr` to `permenanceValue`. Maybe not.
@@ -38,25 +38,14 @@
      - [ ] Convert MovingAverage to a bit, use Data.Bits
      - [ ] Make the temporal pooler pure. Find a way to use random generators without using IO monad.
      - [ ] Create a lighter Region. We dont want to pass large data around. Also, I want to parallelise the algorithm.
-          - [ ] add a step value in cell ID (Why?)
+          - [ ] Add a step value in cell ID (Why?)
           - [ ] See if there is an abstraction that does not need a duplication of the a whole region for each step
                - [ ] The dendrites are the same for currentStep and previous step.
 
 # Future extensions
 - [ ] Encoders
-    - [ ] add other types of Encoders.
-        {- Numeric Range
-        | Numeric Log -- These are types of encodings.
-        | Delta
-        | Category Cyclic Order
-        | Geospatial Range Speed
-        | Text
-
-        data Range = Bounded | UnBounded
-        data InputValue = Number | Vector
-        data Number = Continues Range | Discrete Range
-        -}
-- [ ] perhaps use a rotational representation of the encoder instead of clipping? When getting neighbours.
+    - [ ] Add other types of [Encoders](https://arxiv.org/pdf/1602.05925.pdf).
+- [ ] Perhaps use a rotational representation of the encoder instead of clipping; also when getting neighbours.
 
 ## REPL
 - [ ] Allow saving and loading the model.
