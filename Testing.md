@@ -1,11 +1,27 @@
 # Tests
-- [ ] updateOverlap
-    - [ ] Compute overlap
-    - [ ] isColumnActive
-- [ ] updateInhibition
-- [ ] learn
-- [ ] Double check that no duplicates occur in randIndecies in Region.Utils
-- [ ] Double check boosting update.
-- [ ] Clean up and improve Code
-    - [ ] avoid code duplicate
-- [ ] inhibition radius is updated correctly
+- [ ] Configs. For all uses of config, check if the config is valid.
+- [x] Encoder
+    - [x] Numeric
+- [x] MovingAverage
+- [ ] Region
+    - [ ] initRegion
+- [ ] HTM 
+    - [ ] spatial pooler
+         - [ ] computation of overlap score
+         - [ ] inhibition (get neighbours, activation of columns)
+         - [ ] learning (update boost factor, compute average overlap score,
+    - [ ] temporal pooler
+         - [ ] add context 
+              - [ ] activate predicted cells
+              - [ ] bursting
+              - [ ] maintaining sparsity
+              - [ ] find best matching cell
+              - [ ] find lest used cell
+              - [ ] grow segment
+              - [ ] learn
+              - [ ] punish predicted cells
+         - [ ] predict
+              - [ ] remove dead synapses
+              - [ ] compute matching strength
+              - [ ] update segment state
+              - [ ] predict cells
