@@ -22,25 +22,6 @@
     - [x] Predict
         - [x] activate predicted synapses
 
-# Future extensions
-- [ ] Encoders
-    - [ ] add other types of Encoders.
-        {- Numeric Range
-        | Numeric Log -- These are types of encodings.
-        | Delta
-        | Category Cyclic Order
-        | Geospatial Range Speed
-        | Text
-
-        data Range = Bounded | UnBounded
-        data InputValue = Number | Vector
-        data Number = Continues Range | Discrete Range
-        -}
-- [ ] perhaps use a rotational representation of the encoder instead of clipping? When getting neighbours.
-## REPL
-- [ ] Allow saving and loading the model.
-- [ ] Read data from file
-
 ## Model
 - Correctness
      - [ ] change initConnectionStrength to be defined by a distribution function with a center.
@@ -60,3 +41,23 @@
           - [ ] add a step value in cell ID (Why?)
           - [ ] See if there is an abstraction that does not need a duplication of the a whole region for each step
                - [ ] The dendrites are the same for currentStep and previous step.
+
+# Future extensions
+- [ ] Encoders
+    - [ ] add other types of Encoders.
+        {- Numeric Range
+        | Numeric Log -- These are types of encodings.
+        | Delta
+        | Category Cyclic Order
+        | Geospatial Range Speed
+        | Text
+
+        data Range = Bounded | UnBounded
+        data InputValue = Number | Vector
+        data Number = Continues Range | Discrete Range
+        -}
+- [ ] perhaps use a rotational representation of the encoder instead of clipping? When getting neighbours.
+## REPL
+- [ ] Allow saving and loading the model.
+- [ ] Read data from file
+
