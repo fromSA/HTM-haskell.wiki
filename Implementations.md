@@ -39,7 +39,8 @@
 - [ ] perhaps use a rotational representation of the encoder instead of clipping? When getting neighbours.
 ## REPL
 - [ ] Allow saving and loading the model.
-
+- [ ] read data from file
+- [ ] save region to file
 ## Model
 - Correctness
      - [ ] change initConnectionStrength to be defined by a distribution function with a center.
