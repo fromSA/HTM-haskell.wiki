@@ -15,6 +15,7 @@
 # Example
 ``` Haskell
 import Control.Lens ((^.)) -- Used for record access
+import System.Exit (exitFailure) 
 import System.Random (mkStdGen)
 import System.Random.Shuffle ()
 import SRC.Encoder.Config
