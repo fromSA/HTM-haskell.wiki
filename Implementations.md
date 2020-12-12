@@ -28,7 +28,7 @@
      - [ ] break ties randomly when choosing the least used cell or best matching.
 - Semantic
      - [ ] Convert FeedForwardSynapse to ProximalSynapse and Synapses to DistalSynapse
-     - [ ] Change _connectionStrength and _conStr to PermenanceValue. Maybe not.
+     - [ ] Change `_connectionStrength` and `_conStr` to `permenanceValue`. Maybe not.
 - Performance
      - [ ] Improve performance of getting random cell in HTM.Region.Utils
 - Implementation choices
@@ -57,6 +57,7 @@
         data Number = Continues Range | Discrete Range
         -}
 - [ ] perhaps use a rotational representation of the encoder instead of clipping? When getting neighbours.
+
 ## REPL
 - [ ] Allow saving and loading the model.
 - [ ] Read data from file
