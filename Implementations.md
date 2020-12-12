@@ -1,5 +1,5 @@
 # Basic must have
-- [x] [spatial pooler](https://numenta.com/resources/biological-and-machine-intelligence/spatial-pooling-algorithm/), and also for the [boosting](https://arxiv.org/pdf/1601.06116.pdf)
+- [x] spatial pooler [1](https://numenta.com/resources/biological-and-machine-intelligence/spatial-pooling-algorithm/), [2](https://numenta.com/assets/pdf/spatial-pooling-algorithm/Spatial-Pooling-Algorithm-Details.pdf) and also for the [boosting](https://arxiv.org/pdf/1601.06116.pdf)
     - [x] Compute overlap
     - [x] Inhibition
     - [x] Learning
