@@ -33,15 +33,15 @@
      - [ ] Improve performance of getting random cell in HTM.Region.Utils
      - [ ] Concurrency
 - Implementation choices
-     - [ ] The columns depend on the moving average when being initialised. This should something the HTM algorithm should deside.
-     - [ ] Convert explicit numbers in module to constant values
-     - [ ] Combine newSynapse in HTM.hs with initSynapse in Region.hs
-     - [ ] Convert MovingAverage to a bit, use Data.Bits
-     - [ ] Make the temporal pooler pure. Find a way to use random generators without using IO monad.
-     - [ ] Create a lighter Region. We dont want to pass large data around. Also, I want to parallelise the algorithm.
+
+     - [ ] The columns depend on the moving average when being initialised. This should something the HTM algorithm should decide.
+     - [ ] Convert constant values in module to hyper-parameters if not necessary
+     - [ ] Convert MovingAverage to a bit, use Data.Bits?
+     - [ ] Convert the temporal pooler into a pure function. Find a way to use random generators without using IO monad.
+     - [ ] Create a lighter Region. We don't want to pass large data around. Not sure how thunk in Haskell work yet. Perhaps this is not a problem.
           - [ ] Add a step value in cell ID (Why?)
-          - [ ] See if there is an abstraction that does not need a duplication of the a whole region for each step
-               - [ ] The dendrites are the same for currentStep and previous step.
+          - [ ] Abstract away duplicated values, such as dendrites. 
+               - [ ] Dendrites are the same for currentStep and previous step.
 
 # Future extensions
 - [ ] Encoders
