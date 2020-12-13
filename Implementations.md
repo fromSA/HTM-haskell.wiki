@@ -31,6 +31,7 @@
      - [ ] Change `_connectionStrength` and `_conStr` to `permenanceValue`. Maybe not.
 - Performance
      - [ ] Improve performance of getting random cell in HTM.Region.Utils
+     - [ ] Concurrency
 - Implementation choices
      - [ ] The columns depend on the moving average when being initialised. This should something the HTM algorithm should deside.
      - [ ] Convert explicit numbers in module to constant values
